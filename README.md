@@ -54,7 +54,7 @@ application.
 - Track product warranties.
 - Search, edit and delete purchases.
 
-🔗 [View Project](YOUR_RECEIPT_MEMORY_REPOSITORY_URL)
+🔗 [View Project](https://github.com/SaiMithilesh2946/ReceiptMemory)
 
 ## 📚 Currently Learning
 
