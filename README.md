@@ -65,5 +65,5 @@ application.
 
 ## 🤝 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/mithilesh2946/
 - GitHub: https://github.com/SaiMithilesh2946
